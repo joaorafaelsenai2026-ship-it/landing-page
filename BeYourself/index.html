@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="BeYourself — Menos excesso. Mais essência.">
+    <title>BeYourself | Vista o seu tempo</title>
+
+    <link rel="icon" href="logo.png">
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="announcement">
+        COLEÇÃO 26 <span>•</span> FRETE GRÁTIS ACIMA DE R$299
+    </div>
+
+    <header class="header">
+        <nav class="navigation">
+            <div class="nav-links">
+                <a href="#inicio">Início</a>
+                <a href="#colecao">Coleção</a>
+                <a href="#sobre">Sobre</a>
+            </div>
+
+            <a href="#inicio" class="logo">
+                <img src="logo.png" alt="BeYourself">
+            </a>
+
+            <div class="nav-actions">
+                <button class="icon-button" id="search-button" aria-label="Pesquisar">
+                    <svg viewBox="0 0 24 24">
+                        <circle cx="11" cy="11" r="7"></circle>
+                        <path d="m16 16 5 5"></path>
+                    </svg>
+                </button>
+
+                <button class="icon-button" id="login-button" aria-label="Minha conta">
+                    <svg viewBox="0 0 24 24">
+                        <circle cx="12" cy="8" r="4"></circle>
+                        <path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"></path>
+                    </svg>
+                </button>
+
+                <button class="icon-button bag-button" id="open-cart" aria-label="Abrir sacola">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M5 8h14l1 13H4L5 8Z"></path>
+                        <path d="M9 9V6a3 3 0 0 1 6 0v3"></path>
+                    </svg>
+                    <span id="cart-count">0</span>
+                </button>
+            </div>
+        </nav>
+
+        <div class="search-area" id="search-area">
+            <input type="text" id="search-input" placeholder="O que você está procurando?">
+            <button id="close-search" aria-label="Fechar pesquisa">×</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="hero-content">
+                <span class="eyebrow">NOVA COLEÇÃO • 2026</span>
+                <h1>Vista o seu <em>tempo.</em></h1>
+                <p>
+                    Peças essenciais, escolhas conscientes e um estilo
+                    que acompanha quem você é.
+                </p>
+                <a href="#colecao" class="primary-button">
+                    Explorar coleção <span>→</span>
+                </a>
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=1200"
+                    alt="Moda minimalista"
+                >
+                <span class="image-caption">ESSENCIALMENTE VOCÊ.</span>
+            </div>
+        </section>
+
+        <section class="featured-section">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">ESCOLHAS DA ESTAÇÃO</span>
+                    <h2>Feitos para ficar.</h2>
+                </div>
+                <a href="#colecao" class="text-link">Ver coleção completa →</a>
+            </div>
+
+            <div class="product-grid featured-grid" id="featured-products"></div>
+        </section>
+
+        <section class="catalog-section" id="colecao">
+            <div class="catalog-heading">
+                <span class="eyebrow">BE YOURSELF</span>
+                <h2>O essencial, à sua maneira.</h2>
+                <p>Descubra peças que combinam com a sua essência.</p>
+            </div>
+
+            <div class="catalog-toolbar">
+                <div class="filters">
+                    <button class="filter-button active" data-category="Todos">Todos</button>
+                    <button class="filter-button" data-category="Roupas">Roupas</button>
+                    <button class="filter-button" data-category="Bolsas">Bolsas</button>
+                    <button class="filter-button" data-category="Acessórios">Acessórios</button>
+                </div>
+
+                <select id="sort-products" aria-label="Ordenar produtos">
+                    <option value="default">Ordenar por</option>
+                    <option value="lower">Menor preço</option>
+                    <option value="higher">Maior preço</option>
+                    <option value="name">Nome</option>
+                </select>
+            </div>
+
+            <div class="catalog-info">
+                <span id="product-count">20 produtos</span>
+            </div>
+
+            <div class="product-grid" id="product-list"></div>
+        </section>
+
+        <section class="about-section" id="sobre">
+            <span class="eyebrow">NOSSA ESSÊNCIA</span>
+            <h2>Menos excesso.<br><em>Mais essência.</em></h2>
+            <p>
+                Acreditamos que estilo não precisa de exageros.
+                Criamos uma seleção de peças versáteis para acompanhar
+                diferentes momentos, histórias e versões de você.
+            </p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <img src="logo.png" alt="BeYourself">
+                <p>Menos excesso. Mais essência.</p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Contato</h3>
+                <a href="mailto:contato@beyourself.com">E-mail</a>
+                <a href="#">Instagram</a>
+                <a href="#">Atendimento</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Explore</h3>
+                <a href="#inicio">Início</a>
+                <a href="#colecao">Coleção</a>
+                <a href="#sobre">Sobre nós</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 BeYourself. Todos os direitos reservados.</span>
+            <span>Vista o seu tempo.</span>
+        </div>
+    </footer>
+
+    <!-- LOGIN -->
+    <div class="modal-overlay" id="login-modal">
+        <div class="login-modal">
+            <button class="close-button" id="close-login">×</button>
+            <img src="logo.png" alt="BeYourself">
+
+            <h2>Bem-vindo de volta.</h2>
+            <p>Entre na sua conta para continuar.</p>
+
+            <form id="login-form">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" placeholder="Seu e-mail" required>
+
+                <label for="password">Senha</label>
+                <input type="password" id="password" placeholder="Sua senha" required>
+
+                <button type="submit" class="primary-button full-button">Entrar</button>
+            </form>
+
+            <p class="form-message" id="login-message"></p>
+        </div>
+    </div>
+
+    <!-- SACOLA -->
+    <div class="drawer-overlay" id="drawer-overlay"></div>
+
+    <aside class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <div>
+                <span class="eyebrow">SEUS FAVORITOS</span>
+                <h2>Sua sacola <span id="drawer-count">(0)</span></h2>
+            </div>
+            <button class="close-button" id="close-cart">×</button>
+        </div>
+
+        <div class="shipping-area">
+            <p id="shipping-message">Adicione produtos à sua sacola.</p>
+            <div class="shipping-track">
+                <div id="shipping-progress"></div>
+            </div>
+        </div>
+
+        <div class="cart-items" id="cart-items"></div>
+
+        <div class="empty-cart" id="empty-cart">
+            <span>○</span>
+            <h3>Sua sacola está vazia.</h3>
+            <p>Encontre algo que combine com você.</p>
+            <button id="continue-shopping" class="primary-button">
+                Explorar coleção →
+            </button>
+        </div>
+
+        <div class="cart-footer" id="cart-footer">
+            <div class="subtotal-line">
+                <span>Subtotal</span>
+                <strong id="cart-total">R$ 0,00</strong>
+            </div>
+
+            <p class="shipping-note">Frete calculado na próxima etapa.</p>
+
+            <button class="checkout-button" id="checkout-button">
+                Finalizar compra →
+            </button>
+
+            <button class="continue-button" id="continue-shopping-footer">
+                Continuar comprando
+            </button>
+
+            <p class="checkout-message" id="checkout-message"></p>
+        </div>
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+</html>
